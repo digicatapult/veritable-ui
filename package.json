@@ -1,6 +1,6 @@
 {
   "name": "veritable-ui",
-  "version": "0.21.172",
+  "version": "0.21.173",
   "description": "UI for Veritable",
   "main": "src/index.ts",
   "type": "module",
@@ -40,7 +40,7 @@
   },
   "dependencies": {
     "@digicatapult/tsoa-oauth-express": "^2.0.95",
-    "@kitajs/html": "^4.2.13",
+    "@kitajs/html": "^5.0.3",
     "@kitajs/ts-html-plugin": "^4.1.4",
     "@tsoa/runtime": "^6.6.0",
     "@types/compression": "^1.8.1",
