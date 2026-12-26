@@ -312,7 +312,7 @@ services:
 
   # -------------------- email -------------------------------#
   smtp4dev:
-    image: rnwood/smtp4dev:3.16.1@sha256:211a60c1a4f51ff7ace4a35de055797348994b0e84ab36734991235f90f9ac75
+    image: rnwood/smtp4dev:3.21.0@sha256:d5a9bbbab36dde9f8e838378fd06ad4c244d83adafaeb37c27270b15aed31b83
     container_name: smtp4dev
     ports:
       - "5001:80" # Port for accessing smtp4dev's web interface
