@@ -1,6 +1,6 @@
 {
   "name": "veritable-ui",
-  "version": "0.21.172",
+  "version": "0.21.173",
   "description": "UI for Veritable",
   "main": "src/index.ts",
   "type": "module",
@@ -85,8 +85,8 @@
     "@types/supertest": "^7.2.1",
     "@types/swagger-ui-express": "^4.1.8",
     "@types/ws": "^8.18.2",
-    "@typescript-eslint/eslint-plugin": "^8.77.0",
-    "@typescript-eslint/parser": "^8.77.0",
+    "@typescript-eslint/eslint-plugin": "^8.79.0",
+    "@typescript-eslint/parser": "^8.79.0",
     "chai": "^6.3.0",
     "chai-as-promised": "8.0.2",
     "chai-jest-snapshot": "^2.0.0",
@@ -104,7 +104,7 @@
     "prettier-plugin-organize-imports": "^4.3.0",
     "sinon": "^22.1.0",
     "supertest": "^7.3.2",
-    "testcontainers": "^12.2.3",
+    "testcontainers": "^12.2.4",
     "@typescript/native": "npm:typescript@^7.1.2",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "yaml": "^2.9.1"
